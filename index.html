@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MC Cafe | Freshly Brewed Daily</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #2c1810;
+            --accent: #d4a373;
+        }
+        
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: bold;
+        }
+
+        .hero-section {
+            height: 100vh;
+            min-height: 500px;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://i.pinimg.com/1200x/ef/ab/ac/efabac2183f3753193cd526999a5cfac.jpg') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            color: var(--primary);
+            font-weight: 700;
+            margin-bottom: 50px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background: var(--accent);
+        }
+
+        .menu-card {
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .menu-img-box img {
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .price-tag {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: var(--accent);
+        }
+
+        .cta-btn {
+            background: var(--accent);
+            color: #fff;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .cta-btn:hover {
+            background: #c48f5c;
+            color: white;
+        }
+
+        footer {
+            background: #1a120b;
+        }
+
+        @media (max-width: 768px) {
+            .hero-section {
+                height: 80vh;
+                min-height: 400px;
+            }
+            .section {
+                padding: 60px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-light sticky-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand" href="#home">
+            <img src="/img/image.png" alt="MC Cafe" width="55" height="55">
+            <span>MC Cafe</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="home" class="hero-section">
+        <div class="hero-content">
+            <h1 class="display-3 fw-bold">Welcome to MC Cafe</h1>
+            <p class="lead fs-4 mb-4">Freshly brewed daily • Cozy space for work & relaxation</p>
+            <a href="#menu" class="cta-btn btn-lg">View Our Menu</a>
+        </div>
+    </header>
+
+    <!-- About -->
+    <section id="about" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Our Story</h2>
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h3 class="mb-4">Daily Coffee Destination</h3>
+                    <p class="lead">We believe every cup of coffee brings people together. Since 2020, MC Cafe has been serving premium coffee and creating a warm, welcoming space in Phnom Penh.</p>
+                    <p>Whether you're here to study, work, or simply enjoy a great cup, our cozy atmosphere and friendly service make MC Cafe your perfect daily destination.</p>
+                </div>
+                <div class="col-lg-6 text-center mt-4 mt-lg-0">
+                    <img src="https://i.pinimg.com/1200x/ef/ab/ac/efabac2183f3753193cd526999a5cfac.jpg" 
+                         class="img-fluid rounded shadow" alt="Cafe Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu" class="section">
+        <div class="container">
+            <h2 class="section-title text-center">Our Menu Favorites</h2>
+            <div class="row g-4">
+                <!-- Menu items corrected and consistent -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card card h-100 border-0 shadow">
+                        <div class="menu-img-box">
+                            <img src="https://i.pinimg.com/1200x/ef/ab/ac/efabac2183f3753193cd526999a5cfac.jpg" class="w-100" alt="Latte">
+                        </div>
+                        <div class="card-body">
+                            <h5>Vanilla Bean Latte</h5>
+                            <p>Rich espresso with velvety steamed milk and house-made vanilla syrup.</p>
+                            <span class="price-tag">$4.75</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card card h-100 border-0 shadow">
+                        <div class="menu-img-box">
+                            <img src="https://i.pinimg.com/736x/50/67/68/5067686b2c89c2536216225d39f738f6.jpg" class="w-100" alt="Pour Over">
+                        </div>
+                        <div class="card-body">
+                            <h5>Pour Over Coffee</h5>
+                            <p>Single-origin Ethiopian beans, bright, floral, and citrus notes.</p>
+                            <span class="price-tag">$4.25</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card card h-100 border-0 shadow">
+                        <div class="menu-img-box">
+                            <img src="https://i.pinimg.com/1200x/01/cc/0d/01cc0d28ea776ff02a646cf414e9c453.jpg" class="w-100" alt="Croissant">
+                        </div>
+                        <div class="card-body">
+                            <h5>Almond Croissant</h5>
+                            <p>Flaky French pastry filled with sweet almond cream and topped with almonds.</p>
+                            <span class="price-tag">$3.50</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card card h-100 border-0 shadow">
+                        <div class="menu-img-box">
+                            <img src="https://i.pinimg.com/736x/bd/f6/65/bdf665afa503a372c02d1480388954dc.jpg" class="w-100" alt="Milk Tea">
+                        </div>
+                        <div class="card-body">
+                            <h5>Milk Tea</h5>
+                            <p>Rich blend of tea and milk — smooth and refreshing.</p>
+                            <span class="price-tag">$2.50</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card card h-100 border-0 shadow">
+                        <div class="menu-img-box">
+                            <img src="https://i.pinimg.com/736x/03/f2/12/03f212a2d30bf288a899b62eac032b07.jpg" class="w-100" alt="Matcha">
+                        </div>
+                        <div class="card-body">
+                            <h5>Matcha Latte</h5>
+                            <p>Premium matcha blended with fresh milk.</p>
+                            <span class="price-tag">$4.00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="menu-card card h-100 border-0 shadow">
+                        <div class="menu-img-box">
+                            <img src="https://i.pinimg.com/736x/2f/a3/22/2fa3220aa2f448e798998e8a34ce79e5.jpg" class="w-100" alt="Green Tea">
+                        </div>
+                        <div class="card-body">
+                            <h5>Green Tea</h5>
+                            <p>Antioxidant-rich Japanese green tea.</p>
+                            <span class="price-tag">$1.80</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Find Your Table</h2>
+            <div class="row">
+                <div class="col-lg-5 mb-5">
+                    <h4>Catering & Events</h4>
+                    <p>Looking for a mobile espresso bar or private event? We'd love to help.</p>
+                    <ul class="list-unstyled mt-4">
+                        <li class="mb-3"><i class="fa-solid fa-envelope me-3"></i>hello@mccafe.com</li>
+                        <li class="mb-3"><i class="fa-solid fa-phone me-3"></i>+855 85 358 711</li>
+                        <li class="mb-3"><i class="fa-solid fa-location-dot me-3"></i>56st Rousey Keo, Phnom Penh</li>
+                    </ul>
+                </div>
+                <div class="col-lg-7">
+                    <form onsubmit="event.preventDefault(); alert('Thank you! Your inquiry has been sent.');" class="bg-white p-4 rounded shadow">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <input type="text" class="form-control" placeholder="Your Name" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <input type="email" class="form-control" placeholder="Email Address" required>
+                            </div>
+                        </div>
+                        <textarea class="form-control mb-3" rows="5" placeholder="Tell us about your event or special request..." required></textarea>
+                        <button type="submit" class="btn btn-dark w-100 py-3">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer text-light py-5">
+        <div class="container">
+            <div class="row align-items-center text-center text-md-start">
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <p class="mb-0">© 2026 MC Cafe. All rights reserved.</p>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <div class="social-links d-flex justify-content-center gap-4">
+                        <a href="#" class="text-light fs-3"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="text-light fs-3"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <iframe src="https://maps.google.com/maps?q=Phnom%20Penh&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+                            width="100%" height="180" style="border:0; border-radius:12px;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
